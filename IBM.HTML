@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IBM - International Business Machines Corporation</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: royalblue;
+    color: white;
+}
+
+/* NAVIGATION BAR */
+
+nav {
+    background-color: grey;
+    padding: 12px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px 14px;
+    font-size: 16px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+    color: gold;
+    margin-top: 70px;
+}
+
+.welcome h1 {
+    font-size: 30px;
+}
+
+/* IMAGE CAROUSELS */
+
+.carousel {
+    width: min(600px, 95vw);
+    height: 450px;
+    margin: 30px auto;
+    overflow: hidden;
+    border: 5px solid #2876c9;
+    border-radius: 15px;
+    background-color: black;
+}
+
+.pictures {
+    display: flex;
+    width: max-content;
+}
+
+.pictures img {
+    width: min(600px, 95vw);
+    height: 410px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+/* FIGURES */
+
+.pictures figure {
+    width: min(600px, 95vw);
+    height: 450px;
+    margin: 0;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.pictures figure img {
+    width: 100%;
+    height: 410px;
+    object-fit: contain;
+}
+
+.pictures figcaption {
+    height: 40px;
+    line-height: 40px;
+    background-color: #2876c9;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* 3 IMAGE CAROUSEL */
+
+.slide-3 {
+    animation: slide3 9s infinite;
+}
+
+@keyframes slide3 {
+    0%, 28% {
+        margin-left: 0;
+    }
+
+    33%, 61% {
+        margin-left: calc(-1 * min(600px, 95vw));
+    }
+
+    66%, 94% {
+        margin-left: calc(-2 * min(600px, 95vw));
+    }
+
+    100% {
+        margin-left: 0;
+    }
+}
+
+/* 6 IMAGE CAROUSEL */
+
+.slide-6 {
+    animation: slide6 18s infinite;
+}
+
+@keyframes slide6 {
+    0%, 13% {
+        margin-left: 0;
+    }
+
+    17%, 30% {
+        margin-left: calc(-1 * min(600px, 95vw));
+    }
+
+    34%, 47% {
+        margin-left: calc(-2 * min(600px, 95vw));
+    }
+
+    51%, 64% {
+        margin-left: calc(-3 * min(600px, 95vw));
+    }
+
+    68%, 81% {
+        margin-left: calc(-4 * min(600px, 95vw));
+    }
+
+    85%, 98% {
+        margin-left: calc(-5 * min(600px, 95vw));
+    }
+
+    100% {
+        margin-left: 0;
+    }
+}
+
+/* 7 IMAGE CAROUSEL */
+
+.slide-7 {
+    animation: slide7 21s infinite;
+}
+
+@keyframes slide7 {
+    0%, 10% {
+        margin-left: 0;
+    }
+
+    14%, 24% {
+        margin-left: calc(-1 * min(600px, 95vw));
+    }
+
+    28%, 38% {
+        margin-left: calc(-2 * min(600px, 95vw));
+    }
+
+    42%, 52% {
+        margin-left: calc(-3 * min(600px, 95vw));
+    }
+
+    56%, 66% {
+        margin-left: calc(-4 * min(600px, 95vw));
+    }
+
+    70%, 80% {
+        margin-left: calc(-5 * min(600px, 95vw));
+    }
+
+    84%, 98% {
+        margin-left: calc(-6 * min(600px, 95vw));
+    }
+
+    100% {
+        margin-left: 0;
+    }
+}
+
+/* 10 IMAGE CAROUSEL */
+
+.slide-10 {
+    animation: slide10 30s infinite;
+}
+
+@keyframes slide10 {
+
+    0%, 7% {
+        margin-left: 0;
+    }
+
+    10%, 17% {
+        margin-left: calc(-1 * min(600px, 95vw));
+    }
+
+    20%, 27% {
+        margin-left: calc(-2 * min(600px, 95vw));
+    }
+
+    30%, 37% {
+        margin-left: calc(-3 * min(600px, 95vw));
+    }
+
+    40%, 47% {
+        margin-left: calc(-4 * min(600px, 95vw));
+    }
+
+    50%, 57% {
+        margin-left: calc(-5 * min(600px, 95vw));
+    }
+
+    60%, 67% {
+        margin-left: calc(-6 * min(600px, 95vw));
+    }
+
+    70%, 77% {
+        margin-left: calc(-7 * min(600px, 95vw));
+    }
+
+    80%, 87% {
+        margin-left: calc(-8 * min(600px, 95vw));
+    }
+
+    90%, 98% {
+        margin-left: calc(-9 * min(600px, 95vw));
+    }
+
+    100% {
+        margin-left: 0;
+    }
+}
+
+/* COMMON SECTION DESIGN */
+
+.WHAT,
+.achivement,
+.organiser,
+.history,
+.shares,
+.feedback,
+.aboutme {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: gold;
+    font-size: 28px;
+    padding: 10px;
+}
+
+/* PARAGRAPH DESIGN */
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin: 20px;
+    background-color: lightgray;
+    color: mediumslateblue;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+p:hover {
+    background-color: lightblue;
+    color: darkblue;
+    border-color: blue;
+}
+
+/* IBM SHARES */
+
+.share-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin: 25px;
+}
+
+.share-card {
+    background-color: #0f62fe;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #2876c9;
+    transition: 0.3s;
+}
+
+.share-card:hover {
+    transform: translateY(-5px);
+    background-color: #0043ce;
+}
+
+.share-card h3 {
+    color: gold;
+    font-size: 22px;
+}
+
+.share-card p {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 5px;
+    margin: 5px;
+}
+
+/* CUSTOMER FEEDBACK */
+
+.feedback-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 25px;
+}
+
+.feedback-card {
+    background-color: #0f62fe;
+    border: 2px solid #2876c9;
+    border-radius: 15px;
+    padding: 25px;
+    color: white;
+    transition: 0.3s;
+}
+
+.feedback-card:hover {
+    transform: translateY(-5px);
+    background-color: #0043ce;
+}
+
+.feedback-card h3 {
+    color: gold;
+    font-size: 22px;
+}
+
+.feedback-card p {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 5px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.feedback-card .company {
+    color: gold;
+    font-weight: bold;
+}
+
+.feedback-card a {
+    color: white;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+.feedback-card a:hover {
+    color: gold;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer p {
+    background: transparent;
+    color: white;
+    border: none;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 700px) {
+
+    nav {
+        position: relative;
+        padding: 8px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    .welcome {
+        margin-top: 0;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+
+    .carousel {
+        height: 350px;
+    }
+
+    .pictures img {
+        height: 310px;
+    }
+
+    .pictures figure {
+        height: 350px;
+    }
+
+    .pictures figure img {
+        height: 310px;
+    }
+
+    .pictures figcaption {
+        height: 40px;
+    }
+
+    p {
+        font-size: 16px;
+        margin: 10px;
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .share-info,
+    .feedback-container {
+        margin: 10px;
+    }
+}
+
+/* PAUSE CAROUSEL ON HOVER */
+
+.carousel:hover .pictures {
+    animation-play-state: paused;
+}
+
+#useful-links {
+    background-color: black;
+    color: gold;
+    text-align: center;
+    padding: 20px;
+}
+
+#useful-links a {
+    color: white;
+    text-decoration: none;
+    line-height: 2;
+}
+
+#useful-links a:hover {
+    color: gold;
+    text-decoration: underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#about-us">About Us</a>
+<a href="#achivement">Achievements</a>
+<a href="#ceo">Organisation Chart</a>
+<a href="#history">History</a>
+<a href="#shares">Shares & Investors</a>
+<a href="#useful links">More Information</a>
+<a href="#feedback">Feedback</a>
+<a href="#me">About Me</a>
+
+</nav>
+
+<!-- HOME SECTION -->
+
+<section id="home">
+
+<div class="welcome">
+
+<h1>WELCOME TO IBM (International Business Machines Corporation)</h1>
+
+</div>
+
+<div class="carousel">
+
+<div class="pictures slide-3">
+
+<img src="ibm.jpg" alt="IBM">
+<img src="ibm1.png" alt="IBM Technology">
+<img src="images.jpg" alt="IBM Innovation">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT IBM -->
+
+<div class="WHAT">
+
+<section id="about-us">
+
+<h2>What is IBM❓</h2>
+
+<p>
+
+IBM stands for International Business Machines.<br>
+It is one of the world's largest and most recognised technology companies.<br>
+IBM was founded on June 16, 1911, and has a history of more than a century of innovation.<br>
+Its headquarters is located in Armonk, New York, United States.<br>
+IBM operates in more than 175 countries around the world.<br>
+It provides advanced technology solutions to businesses, governments and organisations.<br><br>
+
+IBM is a company that focuses on technology, innovation, research and development.<br>
+It helps people and businesses solve difficult problems through modern technology.<br>
+IBM develops computer software, hardware and digital solutions.<br>
+It also provides consulting and professional IT services to organisations.<br>
+The company works continuously to make technology more useful, reliable and powerful.<br><br>
+
+One of IBM's important areas is Artificial Intelligence (AI).<br>
+Artificial Intelligence helps computers understand information and perform intelligent tasks.<br>
+IBM develops AI solutions that help businesses analyse data and make better decisions.<br>
+Its IBM watsonx platform supports organisations in using artificial intelligence.<br><br>
+
+IBM also works in Cloud Computing.<br>
+Cloud Computing allows businesses to store, access and manage information over the internet.<br>
+It helps organisations work efficiently without depending only on physical computer systems.<br>
+IBM provides hybrid cloud technology to support modern business operations.<br><br>
+
+Cybersecurity is another important field in which IBM works.<br>
+Cybersecurity protects computers, networks and digital information from online threats.<br>
+IBM helps organisations improve their security and protect valuable business data.<br><br>
+
+IBM is also involved in Data Analytics and Quantum Computing.<br>
+Data Analytics helps organisations understand large amounts of information.<br>
+Quantum Computing explores advanced ways of solving complex computational problems.<br>
+IBM continues to invest in research to develop new and powerful technologies.<br><br>
+
+Apart from technology, IBM provides consulting services to companies worldwide.<br>
+It helps businesses improve their working methods and digital systems.<br>
+IBM works with different industries, including banking, healthcare, education and manufacturing.<br>
+Its solutions help organisations become more productive, innovative and competitive.<br><br>
+
+IBM believes in innovation, teamwork, creativity and continuous learning.<br>
+It encourages employees to develop new skills and explore modern technologies.<br>
+The company has contributed to many important developments in the history of computing.<br><br>
+
+Today, IBM continues to play an important role in shaping the future of technology.<br>
+It works towards building smarter businesses and creating innovative digital solutions.<br>
+Its mission is to use science and technology to make the world work better.<br>
+IBM is not just a technology company; it is also a symbol of innovation, knowledge and progress.
+
+</p>
+
+</section>
+
+</div>
+
+<!-- ACHIEVEMENTS -->
+
+<section id="achivement">
+
+<div class="achivement">
+
+<h2>🏆 Achievements of IBM 🏆</h2>
+
+<div class="carousel">
+
+<div class="pictures slide-6">
+
+<img src="image_5ae6aab9 (1).jpg" alt="IBM Achievement">
+<img src="image_18b7b7a4.jpg" alt="IBM Achievement">
+<img src="image_2061ccbb.jpg" alt="IBM Achievement">
+<img src="image_55468c61.jpg" alt="IBM Achievement">
+<img src="image_9121fa09.jpg" alt="IBM Achievement">
+<img src="image_a52c0429.jpg" alt="IBM Achievement">
+
+</div>
+
+</div>
+
+<p>
+
+IBM has achieved many remarkable milestones in technology, science, research and innovation.<br><br>
+
+IBM introduced the first commercial hard disk drive in 1956.<br><br>
+
+IBM introduced the revolutionary System/360 mainframe computer in 1964.<br><br>
+
+IBM computer systems supported NASA's Apollo Moon missions.<br><br>
+
+IBM developed the IBM Personal Computer in 1981.<br><br>
+
+IBM scientists developed the scanning tunneling microscope, which earned them a Nobel Prize.<br><br>
+
+In 1997, IBM's Deep Blue defeated world chess champion Garry Kasparov.<br><br>
+
+In 2011, IBM Watson defeated human champions on the television quiz show Jeopardy!<br><br>
+
+IBM has made major contributions to artificial intelligence, cloud computing and quantum computing.<br><br>
+
+IBM continues to develop advanced technologies to solve real-world problems and improve human life.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ORGANISATION CHART -->
+
+<section id="ceo">
+
+<div class="organiser">
+
+<h2>👨‍💼 Organisation Chart of IBM 👨‍💼</h2>
+
+<div class="carousel">
+
+<div class="pictures slide-7">
+
+<figure>
+<img src="arvind.jpg" alt="Arvind Krishna">
+<figcaption>Arvind Krishna</figcaption>
+</figure>
+
+<figure>
+<img src="james.jpg" alt="James Kavanaugh">
+<figcaption>James Kavanaugh</figcaption>
+</figure>
+
+<figure>
+<img src="ali.jpg" alt="Mohamad Ali">
+<figcaption>Mohamad Ali</figcaption>
+</figure>
+
+<figure>
+<img src="jay.jpg" alt="Jay Gambetta">
+<figcaption>Jay Gambetta</figcaption>
+</figure>
+
+<figure>
+<img src="nickle.jpg" alt="Nickle LaMoreaux">
+<figcaption>Nickle LaMoreaux</figcaption>
+</figure>
+
+<figure>
+<img src="thomas.jpg" alt="Thomas J Watson Sr">
+<figcaption>Thomas J. Watson Sr.</figcaption>
+</figure>
+
+<figure>
+<img src="gini.jpg" alt="Ginni Rometty">
+<figcaption>Ginni Rometty</figcaption>
+</figure>
+
+</div>
+
+</div>
+
+<p>
+
+IBM is led by a team of experienced leaders who help the company grow in technology, innovation, business and research.<br><br>
+
+<b>Arvind Krishna – Chairman, President and CEO</b><br>
+He leads IBM and focuses on artificial intelligence, cloud computing and quantum computing.<br><br>
+
+<b>James Kavanaugh – Chief Financial Officer (CFO)</b><br>
+He manages IBM's financial activities and business operations.<br><br>
+
+<b>Mohamad Ali – Senior Vice President, IBM Consulting</b><br>
+He leads IBM's consulting business and helps companies with digital transformation.<br><br>
+
+<b>Jay Gambetta – IBM Quantum Leader</b><br>
+He leads research and development in quantum computing.<br><br>
+
+<b>Nickle LaMoreaux – Chief Human Resources Officer</b><br>
+She manages employee development and human resources.<br><br>
+
+<b>Thomas J. Watson Sr. – Former IBM President</b><br>
+He played a major role in building IBM into a globally recognised company.<br><br>
+
+<b>Ginni Rometty – Former Chairman and CEO</b><br>
+She was IBM's first woman CEO and contributed to its transformation in cloud computing and AI.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- HISTORY AND TIMELINE -->
+
+<section id="history">
+
+<div class="history">
+
+<h2>⌛ History & Evolution of IBM (1911–2026) ⌛</h2>
+
+<div class="carousel">
+
+<div class="pictures slide-10">
+
+<figure>
+<img src="history.png" alt="History of IBM">
+<figcaption>History of IBM</figcaption>
+</figure>
+
+<figure>
+<img src="1.jpeg" alt="1911 Beginning">
+<figcaption>1911 – The Beginning of IBM</figcaption>
+</figure>
+
+<figure>
+<img src="name.jpeg" alt="IBM Name">
+<figcaption>1924 – IBM Gets Its Name</figcaption>
+</figure>
+
+<figure>
+<img src="system.jpeg" alt="System 360">
+<figcaption>1964 – System/360 Revolution</figcaption>
+</figure>
+
+<figure>
+<img src="2.jpeg" alt="Apollo Mission">
+<figcaption>1969 – IBM and the Moon Landing</figcaption>
+</figure>
+
+<figure>
+<img src="3.jpeg" alt="IBM Technology">
+<figcaption>IBM Technology Development</figcaption>
+</figure>
+
+<figure>
+<img src="4.jpeg" alt="Deep Blue">
+<figcaption>1997 – Deep Blue Makes History</figcaption>
+</figure>
+
+<figure>
+<img src="5.jpeg" alt="IBM Watson">
+<figcaption>2011 – IBM Watson's Achievement</figcaption>
+</figure>
+
+<figure>
+<img src="6.jpeg" alt="CIMON">
+<figcaption>2018 – Artificial Intelligence in Space</figcaption>
+</figure>
+
+<figure>
+<img src="7.jpeg" alt="Modern IBM">
+<figcaption>Today – Building the Future</figcaption>
+</figure>
+
+</div>
+
+</div>
+
+<p>
+
+<b>1911 – The Beginning of IBM</b><br>
+IBM began on June 16, 1911, as the Computing-Tabulating-Recording Company (C-T-R). It was formed through the merger of three companies that produced business machines, computing scales and time-recording equipment.<br><br>
+
+<b>1914 – Thomas J. Watson Joins</b><br>
+Thomas J. Watson Sr. joined the company as its general manager. He played an important role in expanding the company and building its business culture.<br><br>
+
+<b>1924 – IBM Gets Its Name</b><br>
+The company was officially renamed International Business Machines (IBM), marking the beginning of a globally recognised technology brand.<br><br>
+
+<b>1928 – Introduction of the 80-Column Punch Card</b><br>
+IBM introduced the 80-column punched card, which became an important standard for storing and processing business information.<br><br>
+
+<b>1935 – Supporting Social Security</b><br>
+IBM provided record-keeping equipment to support the United States Social Security system and helped manage large amounts of information.<br><br>
+
+<b>1945 – Beginning of Scientific Research</b><br>
+IBM established the Watson Scientific Computing Laboratory at Columbia University, strengthening its involvement in scientific research and computing.<br><br>
+
+<b>1956 – First Hard Disk Drive</b><br>
+IBM introduced the IBM 350 disk storage unit as part of the RAMAC system. It was the first commercial hard disk drive and transformed digital data storage.<br><br>
+
+<b>1964 – System/360 Revolution</b><br>
+IBM introduced the System/360 family of mainframe computers, transforming business computing through compatible computer systems.<br><br>
+
+<b>1969 – IBM and the Moon Landing</b><br>
+IBM computer systems supported NASA's Apollo missions, contributing to one of humanity's greatest achievements in space exploration.<br><br>
+
+<b>1973 – Barcode Technology</b><br>
+IBM contributed to the development of barcode technology, which transformed retail shopping, product identification and inventory management.<br><br>
+
+<b>1981 – IBM Personal Computer</b><br>
+IBM introduced its first Personal Computer (IBM PC), helping make computers more accessible to individuals, schools, offices and businesses.<br><br>
+
+<b>1997 – Deep Blue Makes History</b><br>
+IBM's Deep Blue supercomputer defeated world chess champion Garry Kasparov, demonstrating the growing power of advanced computing.<br><br>
+
+<b>2000s – Growth of Internet and Business Technology</b><br>
+IBM expanded its work in software, consulting, data management and internet-based technologies, helping organisations modernise their operations.<br><br>
+
+<b>2011 – IBM Watson's Achievement</b><br>
+IBM Watson defeated two former champions on the television quiz show Jeopardy!, becoming a major milestone in artificial intelligence.<br><br>
+
+<b>2018 – Artificial Intelligence in Space</b><br>
+IBM technology contributed to CIMON, an AI-powered astronaut assistant developed with Airbus for use aboard the International Space Station.<br><br>
+
+<b>2023 – Introduction of IBM watsonx</b><br>
+IBM introduced watsonx, an AI and data platform designed to help businesses develop, manage and use artificial intelligence.<br><br>
+
+<b>2024 – Advancing Quantum Computing</b><br>
+IBM continued advancing quantum computing with new processors and developments in quantum technology.<br><br>
+
+<b>2025–2026 – Building the Future</b><br>
+IBM continues to focus on Artificial Intelligence, Quantum Computing, Hybrid Cloud, Cybersecurity and advanced research. Its technologies help businesses and organisations solve complex problems.<br><br>
+
+<b>Conclusion – IBM's Journey</b><br>
+From simple business machines in 1911 to advanced artificial intelligence and quantum computing in 2026, IBM has experienced an extraordinary journey of innovation. Today, IBM continues to develop new technologies and contribute to building a smarter and more connected future.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- IBM SHARES AND INVESTORS -->
+
+<section id="shares">
+
+<div class="shares">
+
+<h2>📈 IBM Shares & Investors 📈</h2>
+
+<div class="carousel">
+
+<div class="pictures slide-3">
+
+<img src="ibm.jpg" alt="IBM Company">
+<img src="ibm1.png" alt="IBM Technology">
+<img src="images.jpg" alt="IBM Innovation">
+
+</div>
+
+</div>
+
+<p>
+
+IBM is a publicly traded company, which means people and institutions can purchase its shares.<br><br>
+
+IBM is listed on the New York Stock Exchange (NYSE).<br>
+Its stock market symbol or ticker is <b>IBM</b>.<br><br>
+
+A share represents a small ownership interest in a company.<br>
+People who purchase IBM shares become shareholders of the company.<br><br>
+
+IBM has different types of investors who participate in the stock market.<br>
+These include individual investors, institutional investors, mutual funds and pension funds.<br><br>
+
+Investors may purchase shares to participate in the company's future growth and potentially receive dividends.<br><br>
+
+The value of IBM shares changes according to market conditions, company performance, business developments and investor expectations.<br><br>
+
+Investors can study IBM's financial reports, annual reports, revenue, profits and future business plans before making investment decisions.
+
+</p>
+
+<div class="share-info">
+
+<div class="share-card">
+<h3>Stock Exchange</h3>
+<p>New York Stock Exchange (NYSE)</p>
+</div>
+
+<div class="share-card">
+<h3>Stock Symbol</h3>
+<p>IBM</p>
+</div>
+
+<div class="share-card">
+<h3>Company Type</h3>
+<p>Publicly Traded Company</p>
+</div>
+
+<div class="share-card">
+<h3>Investors</h3>
+<p>Individuals, Mutual Funds and Institutions</p>
+</div>
+
+</div>
+
+<p>
+For official financial information, visit the
+<a href="https://www.ibm.com/investor?utm_source=chatgpt.com" target="_blank" style="color:blue;">IBM Investor Relations website</a>.
+<br><br>
+Share prices change continuously. Always check the latest market information before making investment decisions.
+</p>
+
+</div>
+
+</section>
+
+<!-- more useful links-->
+<section class="useful link">
+	<div id="useful links">
+		<section id="useful-links">
+
+			<h2> ⚠️More Information⚠️</h2>
+    <a href="https://www.ibm.com" target="_blank">IBM Official Website</a><br>
+    <a href="https://www.ibm.com/products" target="_blank">IBM Products</a><br>
+    <a href="https://research.ibm.com" target="_blank">IBM Research</a><br>
+    <a href="https://www.ibm.com/careers" target="_blank">IBM Careers</a><br>
+    <a href="https://www.ibm.com/investor" target="_blank">IBM Investor Relations</a><br>
+    <a href="https://newsroom.ibm.com" target="_blank">IBM Newsroom</a><br>
+    <a href="https://www.ibm.com/impact" target="_blank">IBM Sustainability</a><br>
+    <a href="https://www.ibm.com/history" target="_blank">IBM History</a>
+</section>
+	</div>
+</section>
+<!-- CUSTOMER FEEDBACK -->
+
+<section id="feedback">
+
+<div class="feedback">
+
+<h2>⭐ IBM Customer Feedback ⭐</h2>
+
+<p>
+IBM works with customers across banking, finance, technology and other industries.
+Here are eight real customer representatives featured in IBM's published customer stories.
+The descriptions below summarise their experiences and are not invented star ratings.
+</p>
+
+<div class="feedback-container">
+
+<div class="feedback-card">
+<h3>Bradesco</h3>
+<p>
+IBM Watson helped Bradesco employees answer customer questions faster and improve customer service.
+</p>
+<p class="company">Mauricio Minas</p>
+<p>EVP of Technology, Bradesco</p>
+<a href="https://www.ibm.com/case-studies/bradesco" target="_blank">Read IBM Customer Story</a>
+</div>
+
+<div class="feedback-card">
+<h3>Bradesco</h3>
+<p>
+Watson's responses helped branch employees provide a more natural and quicker customer experience.
+</p>
+<p class="company">Lorena Alves</p>
+<p>Bradesco Branch Manager</p>
+<a href="https://www.ibm.com/case-studies/bradesco" target="_blank">Read IBM Customer Story</a>
+</div>
+
+<div class="feedback-card">
+<h3>Bradesco</h3>
+<p>
+IBM and Bradesco worked together to apply artificial intelligence to banking and improve service efficiency.
+</p>
+<p class="company">Marcelo Camara</p>
+<p>Bradesco AI Lead</p>
+<a href="https://www.ibm.com/case-studies/bradesco" target="_blank">Read IBM Customer Story</a>
+</div>
+
+<div class="feedback-card">
+<h3>Crédit Mutuel</h3>
+<p>
+IBM Watson helped customer advisors answer questions faster and focus on more complex customer needs.
+</p>
+<p class="company">Pierre Reichert</p>
+<p>Insurance CEO, Crédit Mutuel</p>
+<a href="https://www.ibm.com/case-studies/credit-mutuel" target="_blank">Read IBM Customer Story</a>
+</div>
+
+<div class="feedback-card">
+<h3>Crédit Mutuel</h3>
+<p>
+IBM Watson supports customer advisors by giving them more time to focus on valuable customer interactions.
+</p>
+<p class="company">Mathieu Dehestru</p>
+<p>Head of Transformation, Marketing and Big Data</p>
+<a href="https://www.ibm.com/case-studies/credit-mutuel" target="_blank">Read IBM Customer Story</a>
+</div>
+
+<div class="feedback-card">
+<h3>NatWest Group</h3>
+<p>
+IBM's digital mortgage support helped employees assist homebuyers and improved customer experience.
+</p>
+<p class="company">MaryAnn Fleming</p>
+<p>Head of Homebuying Services, NatWest Group</p>
+<a href="https://www.ibm.com/case-studies/natwest-group-watson" target="_blank">Read IBM Customer Story</a>
+</div>
+
+<div class="feedback-card">
+<h3>Lemvigh-Müller</h3>
+<p>
+IBM Watson technology helped the company explore better ways to recommend suitable products to customers.
+</p>
+<p class="company">Tony Christensen</p>
+<p>Vice President of Finance</p>
+<a href="https://www.ibm.com/case-studies/lemvigh-muller" target="_blank">Read IBM Customer Story</a>
+</div>
+
+<div class="feedback-card">
+<h3>CodeObjects</h3>
+<p>
+IBM Watson technology supported the development of an AI assistant to improve insurance customer service.
+</p>
+<p class="company">Arun Bala</p>
+<p>Vice President of Product Management</p>
+<a href="https://www.ibm.com/case-studies/codeobjects" target="_blank">Read IBM Customer Story</a>
+</div>
+
+</div>
+
+<p>
+These customer experiences demonstrate how IBM technology supports organisations in improving customer service, business operations and innovation.
+</p>
+
+</div>
+
+</section>
+
+<!-- ABOUT ME -->
+
+<section id="me">
+
+<div class="aboutme">
+
+<h2>🙋 About Me 🙋</h2>
+
+<p>
+Welcome to my IBM website project!<br><br>
+
+This website is created to present information about IBM, its history, achievements, leadership, shares and customer experiences.<br><br>
+
+Through this project, I have explored HTML and CSS to create a website with navigation links, image carousels, animations and different content sections.<br><br>
+
+Thank you for visiting my website!
+
+</p>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 IBM Website Project | Created for Educational Purposes
+</p>
+
+</footer>
+
+</body>
+</html>
